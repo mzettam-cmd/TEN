@@ -30,6 +30,7 @@ pip install -r requirements.txt
 python experiments/run_xor.py
 python experiments/run_mnist.py
 python experiments/run_baseline.py
+python experiments/run_backpropagation_xor.py
 ```
 
 Les résultats sont enregistrés dans `results/`.

@@ -1,0 +1,121 @@
+TEN - XOR Experiment
+Device: cpu
+Seed: 42
+Epochs: 10000
+Hidden dimension: 8
+Relaxation steps: 30
+Relaxation learning rate: 0.1
+Temperature: 0.01
+Weight learning rate: 0.05
+
+Epoch    MSE          Accuracy
+--------------------------------
+Epoch    0 | MSE=0.480944 | Acc=0.500
+Epoch  100 | MSE=0.250121 | Acc=0.500
+Epoch  200 | MSE=0.250085 | Acc=0.500
+Epoch  300 | MSE=0.250042 | Acc=0.250
+Epoch  400 | MSE=0.250072 | Acc=0.500
+Epoch  500 | MSE=0.250106 | Acc=0.500
+Epoch  600 | MSE=0.250088 | Acc=0.500
+Epoch  700 | MSE=0.250253 | Acc=0.500
+Epoch  800 | MSE=0.250050 | Acc=0.500
+Epoch  900 | MSE=0.250014 | Acc=0.500
+Epoch 1000 | MSE=0.250079 | Acc=0.500
+Epoch 1100 | MSE=0.250107 | Acc=0.500
+Epoch 1200 | MSE=0.250006 | Acc=0.250
+Epoch 1300 | MSE=0.250274 | Acc=0.500
+Epoch 1400 | MSE=0.250091 | Acc=0.500
+Epoch 1500 | MSE=0.250025 | Acc=0.500
+Epoch 1600 | MSE=0.250007 | Acc=0.250
+Epoch 1700 | MSE=0.250231 | Acc=0.500
+Epoch 1800 | MSE=0.250000 | Acc=0.500
+Epoch 1900 | MSE=0.250026 | Acc=0.500
+Epoch 2000 | MSE=0.250011 | Acc=0.500
+Epoch 2100 | MSE=0.250011 | Acc=0.500
+Epoch 2200 | MSE=0.250001 | Acc=0.500
+Epoch 2300 | MSE=0.249964 | Acc=0.500
+Epoch 2400 | MSE=0.250071 | Acc=0.750
+Epoch 2500 | MSE=0.249943 | Acc=0.250
+Epoch 2600 | MSE=0.249933 | Acc=0.500
+Epoch 2700 | MSE=0.249952 | Acc=0.500
+Epoch 2800 | MSE=0.249915 | Acc=0.500
+Epoch 2900 | MSE=0.249895 | Acc=0.500
+Epoch 3000 | MSE=0.249962 | Acc=0.500
+Epoch 3100 | MSE=0.249971 | Acc=0.500
+Epoch 3200 | MSE=0.250003 | Acc=0.500
+Epoch 3300 | MSE=0.249814 | Acc=0.750
+Epoch 3400 | MSE=0.249749 | Acc=0.500
+Epoch 3500 | MSE=0.249806 | Acc=0.250
+Epoch 3600 | MSE=0.249658 | Acc=0.750
+Epoch 3700 | MSE=0.249728 | Acc=0.500
+Epoch 3800 | MSE=0.249489 | Acc=0.250
+Epoch 3900 | MSE=0.249177 | Acc=0.500
+Epoch 4000 | MSE=0.248826 | Acc=0.500
+Epoch 4100 | MSE=0.248490 | Acc=0.250
+Epoch 4200 | MSE=0.247469 | Acc=0.750
+Epoch 4300 | MSE=0.246015 | Acc=0.750
+Epoch 4400 | MSE=0.243638 | Acc=0.750
+Epoch 4500 | MSE=0.239240 | Acc=0.750
+Epoch 4600 | MSE=0.231508 | Acc=0.750
+Epoch 4700 | MSE=0.219456 | Acc=0.750
+Epoch 4800 | MSE=0.201444 | Acc=0.750
+Epoch 4900 | MSE=0.175488 | Acc=0.750
+Epoch 5000 | MSE=0.142127 | Acc=0.750
+Epoch 5100 | MSE=0.104952 | Acc=1.000
+Epoch 5200 | MSE=0.069230 | Acc=1.000
+Epoch 5300 | MSE=0.041404 | Acc=1.000
+Epoch 5400 | MSE=0.022401 | Acc=1.000
+Epoch 5500 | MSE=0.010796 | Acc=1.000
+Epoch 5600 | MSE=0.005529 | Acc=1.000
+Epoch 5700 | MSE=0.002546 | Acc=1.000
+Epoch 5800 | MSE=0.000973 | Acc=1.000
+Epoch 5900 | MSE=0.000455 | Acc=1.000
+Epoch 6000 | MSE=0.000712 | Acc=1.000
+Epoch 6100 | MSE=0.000294 | Acc=1.000
+Epoch 6200 | MSE=0.000307 | Acc=1.000
+Epoch 6300 | MSE=0.000079 | Acc=1.000
+Epoch 6400 | MSE=0.000845 | Acc=1.000
+Epoch 6500 | MSE=0.000109 | Acc=1.000
+Epoch 6600 | MSE=0.000639 | Acc=1.000
+Epoch 6700 | MSE=0.000086 | Acc=1.000
+Epoch 6800 | MSE=0.000045 | Acc=1.000
+Epoch 6900 | MSE=0.000077 | Acc=1.000
+Epoch 7000 | MSE=0.000312 | Acc=1.000
+Epoch 7100 | MSE=0.000166 | Acc=1.000
+Epoch 7200 | MSE=0.000368 | Acc=1.000
+Epoch 7300 | MSE=0.001080 | Acc=1.000
+Epoch 7400 | MSE=0.000280 | Acc=1.000
+Epoch 7500 | MSE=0.000156 | Acc=1.000
+Epoch 7600 | MSE=0.000627 | Acc=1.000
+Epoch 7700 | MSE=0.000668 | Acc=1.000
+Epoch 7800 | MSE=0.000124 | Acc=1.000
+Epoch 7900 | MSE=0.000441 | Acc=1.000
+Epoch 8000 | MSE=0.000144 | Acc=1.000
+Epoch 8100 | MSE=0.000120 | Acc=1.000
+Epoch 8200 | MSE=0.000184 | Acc=1.000
+Epoch 8300 | MSE=0.000232 | Acc=1.000
+Epoch 8400 | MSE=0.000561 | Acc=1.000
+Epoch 8500 | MSE=0.000492 | Acc=1.000
+Epoch 8600 | MSE=0.000371 | Acc=1.000
+Epoch 8700 | MSE=0.000418 | Acc=1.000
+Epoch 8800 | MSE=0.000132 | Acc=1.000
+Epoch 8900 | MSE=0.000111 | Acc=1.000
+Epoch 9000 | MSE=0.000268 | Acc=1.000
+Epoch 9100 | MSE=0.000225 | Acc=1.000
+Epoch 9200 | MSE=0.000120 | Acc=1.000
+Epoch 9300 | MSE=0.000242 | Acc=1.000
+Epoch 9400 | MSE=0.000254 | Acc=1.000
+Epoch 9500 | MSE=0.001043 | Acc=1.000
+Epoch 9600 | MSE=0.000920 | Acc=1.000
+Epoch 9700 | MSE=0.000327 | Acc=1.000
+Epoch 9800 | MSE=0.000358 | Acc=1.000
+Epoch 9900 | MSE=0.000187 | Acc=1.000
+
+Final predictions:
+[0.0, 0.0] -> 0 | target = 0
+[0.0, 1.0] -> 1 | target = 1
+[1.0, 0.0] -> 1 | target = 1
+[1.0, 1.0] -> 0 | target = 0
+
+Final MSE: 0.000432
+Final Accuracy: 1.000

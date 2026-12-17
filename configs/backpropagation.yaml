@@ -1,0 +1,4 @@
+seed: 42
+epochs: 10000
+hidden_dim: 8
+learning_rate: 0.05
